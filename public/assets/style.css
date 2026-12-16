@@ -14,12 +14,3 @@
 @media(max-width:359px){.container{width:calc(100% - 32px)}.brand-name>span{display:none}.header-inner{height:72px}.hero{padding-top:32px}.hero h1{font-size:3.8rem}.hero-actions{gap:9px}.hero-actions>.button{padding-inline:18px}.hero-actions>.text-link{font-size:.8125rem}.mobile-callbar{padding-inline:14px;gap:8px}.mobile-callbar>.button{padding-inline:12px}.mobile-callbar span{font-size:.6875rem}.price-number{font-size:5rem}.contact-number{font-size:1.85rem}.experience-tag{right:-12px}.tile-inscription{font-size:1.6rem}.site-footer{padding-bottom:112px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.button:hover{transform:none}}
 @media print{.site-header,.hero-visual,.mobile-callbar,.hero-actions,.lightbox,.site-footer,.faq,.button{display:none!important}.container{width:100%}body{color:#000;background:#fff}.hero,.section,.price-section,.contact-section{padding:25px 0}.hero{display:block}.hero h1{font-size:3rem}.price-section,.contact-section{background:#fff;color:#000}.price-copy p,.price-label,.price-explanation,.contact-location{color:#333!important}.trust-line{display:none}.contact-number{font-size:2rem}.about,.process,.price-layout,.contact-layout{gap:30px}.price-details{border-color:#ccc}a[href^='tel']{text-decoration:none}}
-@media (max-width: 620px) {
-  .mobile-callbar {
-    padding-bottom: calc(64px + env(safe-area-inset-bottom));
-  }
-
-  .site-footer {
-    padding-bottom: calc(190px + env(safe-area-inset-bottom));
-  }
-}
