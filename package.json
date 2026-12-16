@@ -1,0 +1,17 @@
+{
+  "name": "oleg-plitka-lipetsk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Олег — частный мастер-плиточник в Липецке и области",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node server.mjs --static",
+    "test": "node --test scripts/test-gallery.mjs"
+  }
+}
